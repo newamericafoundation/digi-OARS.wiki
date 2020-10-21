@@ -1,4 +1,4 @@
-## Issuing Returns
+## Issue Returns
 Returns are issued from the US Department of Justice to the Catan Treasury.
 
 ## Steps
